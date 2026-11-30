@@ -8720,5 +8720,12 @@
     "insight": "",
     "suggestion": "",
     "enriched": false
+  },
+  "https://www.mckinsey.com/industries/retail/our-insights/state-of-fashion": {
+    "category": "ai-management",
+    "tldr": "In a low-growth 2027, there are still emerging demand pockets, from hot spot US cities to Gen Z's small splurges, while AI makes it cheaper than ever for new…",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
   }
 }
