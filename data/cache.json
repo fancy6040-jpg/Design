@@ -8895,5 +8895,89 @@
     "insight": "",
     "suggestion": "",
     "enriched": false
+  },
+  "https://openai.com/business/customer-stories/intuit": {
+    "category": "ai-workflow",
+    "tldr": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://openai.com/index/how-we-measure-alignment": {
+    "category": "ai-cognition",
+    "tldr": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and…",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://openai.com/business/customer-stories/pillsbury": {
+    "category": "ai-cognition",
+    "tldr": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://openai.com/business/customer-stories/leave-a-nest": {
+    "category": "ai-cognition",
+    "tldr": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://openai.com/index/joint-statement-post-quantum-cryptography": {
+    "category": "ai-cognition",
+    "tldr": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography…",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://openai.com/business/customer-stories/godaddy": {
+    "category": "ai-management",
+    "tldr": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product…",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://openai.com/business/customer-stories/momentic": {
+    "category": "ai-agent",
+    "tldr": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/": {
+    "category": "ai-cognition",
+    "tldr": "",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/": {
+    "category": "ai-agent",
+    "tldr": "Generated code can look right while losing the connections that make a design system maintainable. Here’s how to make sure your agent is using your components…",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://www.mckinsey.com/industries/public-sector/our-insights/not-too-big-or-too-small-the-goldilocks-level-for-rewiring-government": {
+    "category": "ai-management",
+    "tldr": "The key to scaling government digital transformations may lie in choosing the right unit of change: end-to-end domains rather than individual use cases or…",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/ai-is-changing-the-way-consumers-shop-are-cmos-ready": {
+    "category": "ai-management",
+    "tldr": "The era of campaign-centric marketing is fast becoming obsolete—yet fewer than 10 percent of marketing functions have rebuilt their work to keep pace. Five…",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://www.mckinsey.com/industries/financial-services/our-insights/insurances-moonshot-automated-end-to-end-claims-processing": {
+    "category": "design-director",
+    "tldr": "Assured CEO and Cofounder Justin Lewis-Weber weighs in on how AI could move the efficient frontier in claims and achieve a goal long thought to be impossible.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
   }
 }
