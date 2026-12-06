@@ -9035,5 +9035,33 @@
     "insight": "",
     "suggestion": "",
     "enriched": false
+  },
+  "https://openai.com/index/joint-statement-recent-advances-cryptography": {
+    "category": "ai-cognition",
+    "tldr": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/": {
+    "category": "ai-workflow",
+    "tldr": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/": {
+    "category": "ai-cognition",
+    "tldr": "Here are Google’s latest AI updates from November 2026",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/": {
+    "category": "ai-cognition",
+    "tldr": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
   }
 }
