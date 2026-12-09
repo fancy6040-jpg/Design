@@ -1,9 +1,104 @@
 {
-  "generated": "2026-12-08T12:33:40.621Z",
-  "cutoff": "2026-11-08T12:32:17.165Z",
-  "total": 56,
+  "generated": "2026-12-09T13:53:54.078Z",
+  "cutoff": "2026-11-09T13:52:16.546Z",
+  "total": 55,
   "sources_attempted": 13,
   "items": [
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "date": "2026-12-08T18:00:00.000Z",
+      "source_id": "openai",
+      "source_name": "OpenAI",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "模型",
+        "产品"
+      ],
+      "category": "ai-cognition",
+      "tldr": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "excerpt": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "date": "2026-12-08T17:00:00.000Z",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "研究",
+        "模型"
+      ],
+      "category": "ai-cognition",
+      "tldr": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "excerpt": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "date": "2026-12-08T17:00:00.000Z",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "研究",
+        "模型"
+      ],
+      "category": "ai-cognition",
+      "tldr": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "excerpt": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "date": "2026-12-08T08:00:00.000Z",
+      "source_id": "openai",
+      "source_name": "OpenAI",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "模型",
+        "产品"
+      ],
+      "category": "ai-cognition",
+      "tldr": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "excerpt": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "date": "2026-12-08T05:00:00.000Z",
+      "source_id": "openai",
+      "source_name": "OpenAI",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "模型",
+        "产品"
+      ],
+      "category": "ai-management",
+      "tldr": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
     {
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -214,63 +309,6 @@
       "enriched": false
     },
     {
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "link": "https://openai.com/business/customer-stories/leave-a-nest",
-      "excerpt": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "date": "2026-12-02T20:00:00.000Z",
-      "source_id": "openai",
-      "source_name": "OpenAI",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "模型",
-        "产品"
-      ],
-      "category": "ai-cognition",
-      "tldr": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography…",
-      "date": "2026-12-02T08:00:00.000Z",
-      "source_id": "openai",
-      "source_name": "OpenAI",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "模型",
-        "产品"
-      ],
-      "category": "ai-cognition",
-      "tldr": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography…",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "excerpt": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "date": "2026-12-02T01:05:00.000Z",
-      "source_id": "openai",
-      "source_name": "OpenAI",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "模型",
-        "产品"
-      ],
-      "category": "ai-workflow",
-      "tldr": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
       "title": "How agents are reshaping software engineering",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
       "excerpt": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
@@ -347,39 +385,20 @@
       "enriched": false
     },
     {
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "excerpt": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
-      "date": "2026-11-19T18:00:00.000Z",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
-      "priority": 0,
+      "title": "Inside a Figma PM’s AI toolkit",
+      "link": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
+      "excerpt": "Figma Product Manager Ezra Mechaber shares how he uses AI to keep up with everyday work, and how his experiments became a shared toolkit for other PMs.",
+      "date": "2026-12-09T00:04:00.000Z",
+      "source_id": "figma",
+      "source_name": "Figma",
+      "priority": 1,
       "tags": [
-        "AI",
-        "研究",
-        "模型"
+        "设计",
+        "工具",
+        "产品"
       ],
-      "category": "ai-agent",
-      "tldr": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-      "excerpt": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
-      "date": "2026-11-19T17:00:00.000Z",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "研究",
-        "模型"
-      ],
-      "category": "ai-cognition",
-      "tldr": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
+      "category": "ai-ux",
+      "tldr": "Figma Product Manager Ezra Mechaber shares how he uses AI to keep up with everyday work, and how his experiments became a shared toolkit for other PMs.",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -746,20 +765,20 @@
       "enriched": false
     },
     {
-      "title": "6 easy ways to use the Figma agent right now",
-      "link": "https://www.figma.com/blog/6-easy-ways-to-use-the-figma-agent-right-now/",
-      "excerpt": "From making designs more expressive and automating busywork, to exploring more possibilities on the canvas, here are six ways to push designers further with…",
-      "date": "2026-11-09T21:46:00.000Z",
-      "source_id": "figma",
-      "source_name": "Figma",
-      "priority": 1,
+      "title": "Don’t sell to yesterday’s tourist: Ten new shifts in Chinese travel",
+      "link": "https://www.mckinsey.com/industries/travel/our-insights/dont-sell-to-yesterdays-tourist-ten-new-shifts-in-chinese-travel",
+      "excerpt": "Evolving spending choices, booking habits, and AI usage are defining the next wave of growth for Chinese travelers.",
+      "date": "2026-12-09T00:00:00.000Z",
+      "source_id": "mckinsey",
+      "source_name": "McKinsey",
+      "priority": 2,
       "tags": [
-        "设计",
-        "工具",
-        "产品"
+        "战略",
+        "管理",
+        "AI"
       ],
-      "category": "ai-agent",
-      "tldr": "From making designs more expressive and automating busywork, to exploring more possibilities on the canvas, here are six ways to push designers further with…",
+      "category": "ai-management",
+      "tldr": "Evolving spending choices, booking habits, and AI usage are defining the next wave of growth for Chinese travelers.",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -803,10 +822,10 @@
       "enriched": false
     },
     {
-      "title": "Where trailblazer meets tradition: Figen Ulgen at Daiichi Life Group",
-      "link": "https://www.mckinsey.com/industries/financial-services/our-insights/where-trailblazer-meets-tradition-figen-ulgen-at-daiichi-life-group",
-      "excerpt": "Daiichi’s group chief data and AI officer talks about trading speed for stewardship, protecting lifetime employment in the age of AI, and why success by 2030…",
-      "date": "2026-12-07T00:00:00.000Z",
+      "title": "Retail banking: Is remote advisory the key to keeping your customers?",
+      "link": "https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers",
+      "excerpt": "Neobanks and AI agents are reshaping customer expectations. Remote advisory offers retail banks a way to compete by deepening customer relationships.",
+      "date": "2026-12-08T00:00:00.000Z",
       "source_id": "mckinsey",
       "source_name": "McKinsey",
       "priority": 2,
@@ -816,7 +835,26 @@
         "AI"
       ],
       "category": "ai-management",
-      "tldr": "Daiichi’s group chief data and AI officer talks about trading speed for stewardship, protecting lifetime employment in the age of AI, and why success by 2030…",
+      "tldr": "Neobanks and AI agents are reshaping customer expectations. Remote advisory offers retail banks a way to compete by deepening customer relationships.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Where physical and digital AI meet: A talk with Trimble CEO Rob Painter",
+      "link": "https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-painter",
+      "excerpt": "The leader reflects on his company’s evolution from GPS pioneer to construction technology leader and on how AI could transform the way the built world is…",
+      "date": "2026-12-08T00:00:00.000Z",
+      "source_id": "mckinsey",
+      "source_name": "McKinsey",
+      "priority": 2,
+      "tags": [
+        "战略",
+        "管理",
+        "AI"
+      ],
+      "category": "design-director",
+      "tldr": "The leader reflects on his company’s evolution from GPS pioneer to construction technology leader and on how AI could transform the way the built world is…",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -917,44 +955,6 @@
       "enriched": false
     },
     {
-      "title": "2026: Overall top ten insights",
-      "link": "https://www.mckinsey.com/featured-insights/year-in-review/year-in-insights",
-      "excerpt": "McKinsey’s most-read insights of 2026 reveal where AI creates real value—and how leadership adapted to make it happen.",
-      "date": "2026-12-07T00:00:00.000Z",
-      "source_id": "mckinsey",
-      "source_name": "McKinsey",
-      "priority": 2,
-      "tags": [
-        "战略",
-        "管理",
-        "AI"
-      ],
-      "category": "ai-management",
-      "tldr": "McKinsey’s most-read insights of 2026 reveal where AI creates real value—and how leadership adapted to make it happen.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "Fit for the race: The anatomy of an AI-native organization",
-      "link": "https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
-      "excerpt": "The structure of AI-native companies provides established organizations with valuable insights as they rethink their operating models for an agentic future.",
-      "date": "2026-12-07T00:00:00.000Z",
-      "source_id": "mckinsey",
-      "source_name": "McKinsey",
-      "priority": 2,
-      "tags": [
-        "战略",
-        "管理",
-        "AI"
-      ],
-      "category": "ai-management",
-      "tldr": "The structure of AI-native companies provides established organizations with valuable insights as they rethink their operating models for an agentic future.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
       "title": "Four Habits of Tech-Savvy Leaders",
       "link": "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/",
       "excerpt": "Sidsel Sorensen / Ikon Images The new technology thundered onto the scene, generating fear and elation. Financial markets gyrated. An army of workers trained…",
@@ -1045,25 +1045,6 @@
       ],
       "category": "ai-management",
       "tldr": "Aron Vellekoop León/Ikon Images Transparency can be a powerful lever, yet it is also combustible. When businesses raise visibility faster than they build the…",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "Do More With Sustainability Data",
-      "link": "https://sloanreview.mit.edu/article/do-more-with-sustainability-data/",
-      "excerpt": "Maria Bloom/Ikon Images Many large companies have invested significant amounts of time and capital into sustainability reporting. In 2022, the European Union’s…",
-      "date": "2026-11-09T12:00:41.000Z",
-      "source_id": "mit-sloan",
-      "source_name": "MIT Sloan",
-      "priority": 2,
-      "tags": [
-        "管理",
-        "AI",
-        "战略"
-      ],
-      "category": "ai-management",
-      "tldr": "Maria Bloom/Ikon Images Many large companies have invested significant amounts of time and capital into sustainability reporting. In 2022, the European Union’s…",
       "insight": "",
       "suggestion": "",
       "enriched": false

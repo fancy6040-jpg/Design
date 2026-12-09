@@ -9147,5 +9147,68 @@
     "insight": "",
     "suggestion": "",
     "enriched": false
+  },
+  "https://openai.com/index/vulnerability-response-with-ai": {
+    "category": "ai-cognition",
+    "tldr": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": {
+    "category": "ai-cognition",
+    "tldr": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/": {
+    "category": "ai-cognition",
+    "tldr": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
+    "category": "ai-cognition",
+    "tldr": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://openai.com/index/millennium-expands-openai-access": {
+    "category": "ai-management",
+    "tldr": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/": {
+    "category": "ai-ux",
+    "tldr": "Figma Product Manager Ezra Mechaber shares how he uses AI to keep up with everyday work, and how his experiments became a shared toolkit for other PMs.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://www.mckinsey.com/industries/travel/our-insights/dont-sell-to-yesterdays-tourist-ten-new-shifts-in-chinese-travel": {
+    "category": "ai-management",
+    "tldr": "Evolving spending choices, booking habits, and AI usage are defining the next wave of growth for Chinese travelers.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers": {
+    "category": "ai-management",
+    "tldr": "Neobanks and AI agents are reshaping customer expectations. Remote advisory offers retail banks a way to compete by deepening customer relationships.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-painter": {
+    "category": "design-director",
+    "tldr": "The leader reflects on his company’s evolution from GPS pioneer to construction technology leader and on how AI could transform the way the built world is…",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
   }
 }
