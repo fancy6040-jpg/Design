@@ -1,9 +1,123 @@
 {
-  "generated": "2026-12-09T13:53:54.078Z",
-  "cutoff": "2026-11-09T13:52:16.546Z",
+  "generated": "2026-12-10T16:07:30.672Z",
+  "cutoff": "2026-11-10T16:05:58.271Z",
   "total": 55,
   "sources_attempted": 13,
   "items": [
+    {
+      "title": "Investing in San Francisco",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "excerpt": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "date": "2026-12-10T15:00:00.000Z",
+      "source_id": "openai",
+      "source_name": "OpenAI",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "模型",
+        "产品"
+      ],
+      "category": "ai-cognition",
+      "tldr": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Honoring human rights defenders",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "excerpt": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "date": "2026-12-10T14:00:00.000Z",
+      "source_id": "openai",
+      "source_name": "OpenAI",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "模型",
+        "产品"
+      ],
+      "category": "ai-management",
+      "tldr": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "date": "2026-12-10T13:59:25.000Z",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "研究",
+        "模型"
+      ],
+      "category": "ai-cognition",
+      "tldr": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "excerpt": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "date": "2026-12-09T18:00:00.000Z",
+      "source_id": "openai",
+      "source_name": "OpenAI",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "模型",
+        "产品"
+      ],
+      "category": "ai-cognition",
+      "tldr": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "date": "2026-12-09T16:00:00.000Z",
+      "source_id": "openai",
+      "source_name": "OpenAI",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "模型",
+        "产品"
+      ],
+      "category": "ai-agent",
+      "tldr": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "date": "2026-12-09T09:00:00.000Z",
+      "source_id": "openai",
+      "source_name": "OpenAI",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "模型",
+        "产品"
+      ],
+      "category": "ai-cognition",
+      "tldr": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
     {
       "title": "Scaling a coordinated response to critical vulnerabilities",
       "link": "https://openai.com/index/vulnerability-response-with-ai",
@@ -24,10 +138,10 @@
       "enriched": false
     },
     {
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "excerpt": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "date": "2026-12-08T17:00:00.000Z",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "excerpt": "",
+      "date": "2026-12-08T14:20:38.000Z",
       "source_id": "deepmind",
       "source_name": "Google DeepMind",
       "priority": 0,
@@ -37,26 +151,7 @@
         "模型"
       ],
       "category": "ai-cognition",
-      "tldr": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "excerpt": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "date": "2026-12-08T17:00:00.000Z",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "研究",
-        "模型"
-      ],
-      "category": "ai-cognition",
-      "tldr": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "tldr": "",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -100,25 +195,6 @@
       "enriched": false
     },
     {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "excerpt": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "date": "2026-12-07T18:00:00.000Z",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "研究",
-        "模型"
-      ],
-      "category": "ai-cognition",
-      "tldr": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "excerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
@@ -157,48 +233,10 @@
       "enriched": false
     },
     {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "date": "2026-12-04T00:00:00.000Z",
-      "source_id": "openai",
-      "source_name": "OpenAI",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "模型",
-        "产品"
-      ],
-      "category": "ai-cognition",
-      "tldr": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "excerpt": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "date": "2026-12-03T18:00:00.000Z",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "研究",
-        "模型"
-      ],
-      "category": "ai-workflow",
-      "tldr": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "The latest AI news we announced in November 2026",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "excerpt": "Here are Google’s latest AI updates from November 2026",
-      "date": "2026-12-03T17:00:00.000Z",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "excerpt": "",
+      "date": "2026-12-01T17:01:46.000Z",
       "source_id": "deepmind",
       "source_name": "Google DeepMind",
       "priority": 0,
@@ -208,35 +246,16 @@
         "模型"
       ],
       "category": "ai-cognition",
-      "tldr": "Here are Google’s latest AI updates from November 2026",
+      "tldr": "",
       "insight": "",
       "suggestion": "",
       "enriched": false
     },
     {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "link": "https://openai.com/business/customer-stories/intuit",
-      "excerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "date": "2026-12-03T14:00:00.000Z",
-      "source_id": "openai",
-      "source_name": "OpenAI",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "模型",
-        "产品"
-      ],
-      "category": "ai-workflow",
-      "tldr": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "excerpt": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "date": "2026-12-03T14:00:00.000Z",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "date": "2026-12-01T16:58:29.000Z",
       "source_id": "deepmind",
       "source_name": "Google DeepMind",
       "priority": 0,
@@ -246,73 +265,35 @@
         "模型"
       ],
       "category": "ai-cognition",
-      "tldr": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "tldr": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
       "insight": "",
       "suggestion": "",
       "enriched": false
     },
     {
-      "title": "How we measure alignment",
-      "link": "https://openai.com/index/how-we-measure-alignment",
-      "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and…",
-      "date": "2026-12-03T12:00:00.000Z",
-      "source_id": "openai",
-      "source_name": "OpenAI",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "excerpt": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "date": "2026-11-24T13:07:53.000Z",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
       "priority": 0,
       "tags": [
         "AI",
-        "模型",
-        "产品"
+        "研究",
+        "模型"
       ],
       "category": "ai-cognition",
-      "tldr": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and…",
+      "tldr": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
       "insight": "",
       "suggestion": "",
       "enriched": false
     },
     {
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "link": "https://openai.com/business/customer-stories/pillsbury",
-      "excerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "date": "2026-12-03T08:00:00.000Z",
-      "source_id": "openai",
-      "source_name": "OpenAI",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "模型",
-        "产品"
-      ],
-      "category": "ai-cognition",
-      "tldr": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "The demand for frontier intelligence",
-      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "date": "2026-12-02T20:00:00.000Z",
-      "source_id": "openai",
-      "source_name": "OpenAI",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "模型",
-        "产品"
-      ],
-      "category": "ai-cognition",
-      "tldr": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "How agents are reshaping software engineering",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "excerpt": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "date": "2026-11-30T17:00:00.000Z",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "excerpt": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "date": "2026-11-23T16:59:40.000Z",
       "source_id": "deepmind",
       "source_name": "Google DeepMind",
       "priority": 0,
@@ -322,54 +303,16 @@
         "模型"
       ],
       "category": "ai-agent",
-      "tldr": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "tldr": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
       "insight": "",
       "suggestion": "",
       "enriched": false
     },
     {
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "excerpt": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-      "date": "2026-11-30T15:00:00.000Z",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "研究",
-        "模型"
-      ],
-      "category": "ai-management",
-      "tldr": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "excerpt": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "date": "2026-11-24T16:00:00.000Z",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "研究",
-        "模型"
-      ],
-      "category": "ai-management",
-      "tldr": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "excerpt": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
-      "date": "2026-11-23T17:00:00.000Z",
+      "title": "Introducing Gemini 4 Neon",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "excerpt": "",
+      "date": "2026-11-18T21:35:43.000Z",
       "source_id": "deepmind",
       "source_name": "Google DeepMind",
       "priority": 0,
@@ -379,7 +322,83 @@
         "模型"
       ],
       "category": "ai-cognition",
-      "tldr": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
+      "tldr": "",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "excerpt": "",
+      "date": "2026-11-18T21:35:43.000Z",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "研究",
+        "模型"
+      ],
+      "category": "ai-cognition",
+      "tldr": "",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Genie 4 is now available",
+      "link": "https://deepmind.google/blog/genie-4-is-now-available/",
+      "excerpt": "",
+      "date": "2026-11-18T18:13:42.000Z",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "研究",
+        "模型"
+      ],
+      "category": "ai-cognition",
+      "tldr": "",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Introducing Gemini 4 Hydrogen",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+      "excerpt": "",
+      "date": "2026-11-12T18:00:50.000Z",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "研究",
+        "模型"
+      ],
+      "category": "ai-cognition",
+      "tldr": "",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "How leaders are approaching AI adoption that endures",
+      "link": "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/",
+      "excerpt": "Figma’s Director of AI Model Design Emily Campbell joins Head of Insights Andrew Hogan in a conversation about how teams at Figma drive AI adoption that lasts.",
+      "date": "2026-12-09T19:00:00.000Z",
+      "source_id": "figma",
+      "source_name": "Figma",
+      "priority": 1,
+      "tags": [
+        "设计",
+        "工具",
+        "产品"
+      ],
+      "category": "ai-ux",
+      "tldr": "Figma’s Director of AI Model Design Emily Campbell joins Head of Insights Andrew Hogan in a conversation about how teams at Figma drive AI adoption that lasts.",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -387,7 +406,7 @@
     {
       "title": "Inside a Figma PM’s AI toolkit",
       "link": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
-      "excerpt": "Figma Product Manager Ezra Mechaber shares how he uses AI to keep up with everyday work, and how his experiments became a shared toolkit for other PMs.",
+      "excerpt": "Figma Product Manager Ezra Mechaber shares how he uses AI to keep up with everyday work, and how his team’s experiments became a shared toolkit for other PMs.",
       "date": "2026-12-09T00:04:00.000Z",
       "source_id": "figma",
       "source_name": "Figma",
@@ -746,20 +765,58 @@
       "enriched": false
     },
     {
-      "title": "How 3D transforms and Figma’s agent brought a launch video to life",
-      "link": "https://www.figma.com/blog/how-3d-transforms-and-figmas-agent-brought-a-launch-video-to-life/",
-      "excerpt": "See how Figma’s Brand Studio team combined 3D design, agent-built plugins, shaders, and motion to create a video together on the canvas.",
-      "date": "2026-11-12T14:00:00.000Z",
-      "source_id": "figma",
-      "source_name": "Figma",
-      "priority": 1,
+      "title": "The future of marketing: Unlocking enterprise growth with AI",
+      "link": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
+      "excerpt": "CEOs expect measurable growth from marketing. CMOs can reinvent marketing using agentic AI as a true engine of growth, but success requires redesigning the…",
+      "date": "2026-12-10T00:00:00.000Z",
+      "source_id": "mckinsey",
+      "source_name": "McKinsey",
+      "priority": 2,
       "tags": [
-        "设计",
-        "工具",
-        "产品"
+        "战略",
+        "管理",
+        "AI"
       ],
-      "category": "ai-agent",
-      "tldr": "See how Figma’s Brand Studio team combined 3D design, agent-built plugins, shaders, and motion to create a video together on the canvas.",
+      "category": "design-director",
+      "tldr": "CEOs expect measurable growth from marketing. CMOs can reinvent marketing using agentic AI as a true engine of growth, but success requires redesigning the…",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Business value and disruption from AI",
+      "link": "https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai",
+      "excerpt": "AI will expand value while disrupting who holds it. With up to $12 trillion at stake by 2035, businesses should look to the competitive advantages that AI…",
+      "date": "2026-12-10T00:00:00.000Z",
+      "source_id": "mckinsey",
+      "source_name": "McKinsey",
+      "priority": 2,
+      "tags": [
+        "战略",
+        "管理",
+        "AI"
+      ],
+      "category": "ai-management",
+      "tldr": "AI will expand value while disrupting who holds it. With up to $12 trillion at stake by 2035, businesses should look to the competitive advantages that AI…",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Why OpenAI’s chief economist is bullish on humans",
+      "link": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/why-openais-chief-economist-is-bullish-on-humans",
+      "excerpt": "Ronnie Chatterji explains why some AI projects succeed and others fail—and why human judgment is vital to converting AI investment into growth.",
+      "date": "2026-12-10T00:00:00.000Z",
+      "source_id": "mckinsey",
+      "source_name": "McKinsey",
+      "priority": 2,
+      "tags": [
+        "战略",
+        "管理",
+        "AI"
+      ],
+      "category": "ai-management",
+      "tldr": "Ronnie Chatterji explains why some AI projects succeed and others fail—and why human judgment is vital to converting AI investment into growth.",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -784,10 +841,29 @@
       "enriched": false
     },
     {
-      "title": "More than machines: Building community on the gym floor",
-      "link": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/more-than-machines-building-community-on-the-gym-floor",
-      "excerpt": "Informed customers aren’t always loyal ones. Life Fitness / Hammer Strength CEO Jim Pisani explains why his executives spend time in the field and what that’s…",
-      "date": "2026-12-08T00:00:00.000Z",
+      "title": "Why fair financing matters for economic mobility",
+      "link": "https://www.mckinsey.com/institute-for-economic-mobility/overview/why-fair-financing-matters-for-economic-mobility",
+      "excerpt": "Author Antony Bugg-Levine explains how expanding access to fair financing can help Americans turn hard work and opportunity into ownership, security, and…",
+      "date": "2026-12-09T00:00:00.000Z",
+      "source_id": "mckinsey",
+      "source_name": "McKinsey",
+      "priority": 2,
+      "tags": [
+        "战略",
+        "管理",
+        "AI"
+      ],
+      "category": "ai-management",
+      "tldr": "Author Antony Bugg-Levine explains how expanding access to fair financing can help Americans turn hard work and opportunity into ownership, security, and…",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "The next phase of AI infrastructure",
+      "link": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-next-phase-of-ai-infrastructure",
+      "excerpt": "Vertiv CEO Giordano Albertazzi on why integration, efficiency, scale, and speed will define the decade ahead for data centers.",
+      "date": "2026-12-09T00:00:00.000Z",
       "source_id": "mckinsey",
       "source_name": "McKinsey",
       "priority": 2,
@@ -797,16 +873,16 @@
         "AI"
       ],
       "category": "design-director",
-      "tldr": "Informed customers aren’t always loyal ones. Life Fitness / Hammer Strength CEO Jim Pisani explains why his executives spend time in the field and what that’s…",
+      "tldr": "Vertiv CEO Giordano Albertazzi on why integration, efficiency, scale, and speed will define the decade ahead for data centers.",
       "insight": "",
       "suggestion": "",
       "enriched": false
     },
     {
-      "title": "Granularity of growth in a turbulent era",
-      "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/granularity-of-growth-in-a-turbulent-era",
-      "excerpt": "The growth engines of the past decade are faltering, but others are accelerating. New technologies can help leaders find pockets of profitable growth amid…",
-      "date": "2026-12-08T00:00:00.000Z",
+      "title": "M3 CEO Itaru Tanimura: A philosophy of continuous challenge",
+      "link": "https://www.mckinsey.com/featured-insights/future-of-asia/m3-ceo-itaru-tanimura-a-philosophy-of-continuous-challenge",
+      "excerpt": "Itaru Tanimura, one of Japan’s leading executives, unpacks his journey to success with M3.",
+      "date": "2026-12-09T00:00:00.000Z",
       "source_id": "mckinsey",
       "source_name": "McKinsey",
       "priority": 2,
@@ -815,27 +891,8 @@
         "管理",
         "AI"
       ],
-      "category": "ai-management",
-      "tldr": "The growth engines of the past decade are faltering, but others are accelerating. New technologies can help leaders find pockets of profitable growth amid…",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "Retail banking: Is remote advisory the key to keeping your customers?",
-      "link": "https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers",
-      "excerpt": "Neobanks and AI agents are reshaping customer expectations. Remote advisory offers retail banks a way to compete by deepening customer relationships.",
-      "date": "2026-12-08T00:00:00.000Z",
-      "source_id": "mckinsey",
-      "source_name": "McKinsey",
-      "priority": 2,
-      "tags": [
-        "战略",
-        "管理",
-        "AI"
-      ],
-      "category": "ai-management",
-      "tldr": "Neobanks and AI agents are reshaping customer expectations. Remote advisory offers retail banks a way to compete by deepening customer relationships.",
+      "category": "design-director",
+      "tldr": "Itaru Tanimura, one of Japan’s leading executives, unpacks his journey to success with M3.",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -860,10 +917,10 @@
       "enriched": false
     },
     {
-      "title": "Mastering the high-stakes art of pharma production ramp-ups",
-      "link": "https://www.mckinsey.com/capabilities/operations/our-insights/mastering-the-high-stakes-art-of-pharma-production-ramp-ups",
-      "excerpt": "As a historic wave of investment brings new manufacturing facilities online, pharma companies can maximize the value of their capital expenditure through…",
-      "date": "2026-12-07T00:00:00.000Z",
+      "title": "Retail banking: Is remote advisory the key to keeping your customers?",
+      "link": "https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers",
+      "excerpt": "Neobanks and AI agents are reshaping customer expectations. Remote advisory offers retail banks a way to compete by deepening customer relationships.",
+      "date": "2026-12-08T00:00:00.000Z",
       "source_id": "mckinsey",
       "source_name": "McKinsey",
       "priority": 2,
@@ -873,35 +930,16 @@
         "AI"
       ],
       "category": "ai-management",
-      "tldr": "As a historic wave of investment brings new manufacturing facilities online, pharma companies can maximize the value of their capital expenditure through…",
+      "tldr": "Neobanks and AI agents are reshaping customer expectations. Remote advisory offers retail banks a way to compete by deepening customer relationships.",
       "insight": "",
       "suggestion": "",
       "enriched": false
     },
     {
-      "title": "‘Guardrails before scale’ key to speed in agentic software development",
-      "link": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/guardrails-before-scale-key-to-speed-in-agentic-software-development",
-      "excerpt": "Sonatype CEO Bhagwat Swaroop makes a case for redesigning software development around continuous verification, developer-native governance, and machine-speed…",
-      "date": "2026-12-07T00:00:00.000Z",
-      "source_id": "mckinsey",
-      "source_name": "McKinsey",
-      "priority": 2,
-      "tags": [
-        "战略",
-        "管理",
-        "AI"
-      ],
-      "category": "design-director",
-      "tldr": "Sonatype CEO Bhagwat Swaroop makes a case for redesigning software development around continuous verification, developer-native governance, and machine-speed…",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "2026: The year in charts",
-      "link": "https://www.mckinsey.com/featured-insights/year-in-review/year-in-charts",
-      "excerpt": "Here’s a look back at some of our favorite data visualizations from the year.",
-      "date": "2026-12-07T00:00:00.000Z",
+      "title": "Granularity of growth in a turbulent era",
+      "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/granularity-of-growth-in-a-turbulent-era",
+      "excerpt": "The growth engines of the past decade are faltering, but others are accelerating. New technologies can help leaders find pockets of profitable growth amid…",
+      "date": "2026-12-08T00:00:00.000Z",
       "source_id": "mckinsey",
       "source_name": "McKinsey",
       "priority": 2,
@@ -911,45 +949,7 @@
         "AI"
       ],
       "category": "ai-management",
-      "tldr": "Here’s a look back at some of our favorite data visualizations from the year.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "How to succeed in a shifting cementitious, concrete, and aggregates market",
-      "link": "https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/how-to-succeed-in-a-shifting-cementitious-concrete-and-aggregates-market",
-      "excerpt": "After years of growth, the cement, concrete, and aggregates industry faces a shift away from clinker that could change where value is created, how portfolios…",
-      "date": "2026-12-07T00:00:00.000Z",
-      "source_id": "mckinsey",
-      "source_name": "McKinsey",
-      "priority": 2,
-      "tags": [
-        "战略",
-        "管理",
-        "AI"
-      ],
-      "category": "ai-management",
-      "tldr": "After years of growth, the cement, concrete, and aggregates industry faces a shift away from clinker that could change where value is created, how portfolios…",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "The new CPG growth equation: Global scale, local relevance",
-      "link": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/the-new-cpg-growth-equation-global-scale-local-relevance",
-      "excerpt": "As discovery moves from the shelf to social feeds and AI platforms, local brands are outcompeting global CPG companies on relevance. Learning from three types…",
-      "date": "2026-12-07T00:00:00.000Z",
-      "source_id": "mckinsey",
-      "source_name": "McKinsey",
-      "priority": 2,
-      "tags": [
-        "战略",
-        "管理",
-        "AI"
-      ],
-      "category": "ai-management",
-      "tldr": "As discovery moves from the shelf to social feeds and AI platforms, local brands are outcompeting global CPG companies on relevance. Learning from three types…",
+      "tldr": "The growth engines of the past decade are faltering, but others are accelerating. New technologies can help leaders find pockets of profitable growth amid…",
       "insight": "",
       "suggestion": "",
       "enriched": false
