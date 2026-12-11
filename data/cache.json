@@ -9308,5 +9308,61 @@
     "insight": "",
     "suggestion": "",
     "enriched": false
+  },
+  "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/": {
+    "category": "ai-cognition",
+    "tldr": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/": {
+    "category": "ai-cognition",
+    "tldr": "",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://openai.com/policies/au-privacy-information": {
+    "category": "ai-management",
+    "tldr": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
+    "category": "ai-cognition",
+    "tldr": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters": {
+    "category": "ai-management",
+    "tldr": "AI expands possibilities, but people determine which ones are worth pursuing. As human work becomes more about judgment, purpose helps employees make choices…",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world": {
+    "category": "ai-management",
+    "tldr": "Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply…",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/how-ai-labs-at-salesforce-is-putting-ai-to-work-across-the-enterprise": {
+    "category": "ai-management",
+    "tldr": "Kaylin Voss, chief revenue officer of Salesforce’s AI Labs, explains how the business, which operates like a venture firm inside Salesforce, uses AI to help…",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://www.mckinsey.com/featured-insights/muffet-mcgraw-on-winning-let-the-team-own-the-goal": {
+    "category": "ai-management",
+    "tldr": "The Hall of Fame basketball coach on why winning is about the process, learning from every loss, and the four most important words a leader can say.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
   }
 }
