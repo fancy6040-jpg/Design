@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T16:13:08.123Z",
-  "cutoff": "2026-11-12T16:12:04.677Z",
+  "generated": "2026-12-13T15:11:03.722Z",
+  "cutoff": "2026-11-13T15:10:08.790Z",
   "total": 54,
   "sources_attempted": 13,
   "items": [
@@ -765,6 +765,25 @@
       "enriched": false
     },
     {
+      "title": "AI’s next power play: Perspectives on the future of AI infrastructure",
+      "link": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/ais-next-power-play-perspectives-on-the-future-of-ai-infrastructure",
+      "excerpt": "Data centers in space, advanced cooling, nuclear energy: New technologies and innovations could dramatically transform AI infrastructure over the next two…",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source_id": "mckinsey",
+      "source_name": "McKinsey",
+      "priority": 2,
+      "tags": [
+        "战略",
+        "管理",
+        "AI"
+      ],
+      "category": "ai-management",
+      "tldr": "Data centers in space, advanced cooling, nuclear energy: New technologies and innovations could dramatically transform AI infrastructure over the next two…",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
       "title": "The more AI can do, the more purpose matters",
       "link": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters",
       "excerpt": "AI expands possibilities, but people determine which ones are worth pursuing. As human work becomes more about judgment, purpose helps employees make choices…",
@@ -779,6 +798,25 @@
       ],
       "category": "ai-management",
       "tldr": "AI expands possibilities, but people determine which ones are worth pursuing. As human work becomes more about judgment, purpose helps employees make choices…",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Scaling agentic AI across the healthcare revenue cycle",
+      "link": "https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle",
+      "excerpt": "Most health systems now use AI in the revenue cycle, but few have seen tangible results. Success stems from partnering across functions and building agentic…",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source_id": "mckinsey",
+      "source_name": "McKinsey",
+      "priority": 2,
+      "tags": [
+        "战略",
+        "管理",
+        "AI"
+      ],
+      "category": "ai-management",
+      "tldr": "Most health systems now use AI in the revenue cycle, but few have seen tangible results. Success stems from partnering across functions and building agentic…",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -822,10 +860,10 @@
       "enriched": false
     },
     {
-      "title": "AI’s next power play: Perspectives on the future of AI infrastructure",
-      "link": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/ais-next-power-play-perspectives-on-the-future-of-ai-infrastructure",
-      "excerpt": "Data centers in space, advanced cooling, nuclear energy: New technologies and innovations could dramatically transform AI infrastructure over the next two…",
-      "date": "2026-12-11T00:00:00.000Z",
+      "title": "Business value and disruption from AI",
+      "link": "https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai",
+      "excerpt": "AI will expand value while disrupting who holds it. With up to $12 trillion at stake by 2035, businesses should look to the competitive advantages that AI…",
+      "date": "2026-12-10T00:00:00.000Z",
       "source_id": "mckinsey",
       "source_name": "McKinsey",
       "priority": 2,
@@ -835,26 +873,7 @@
         "AI"
       ],
       "category": "ai-management",
-      "tldr": "Data centers in space, advanced cooling, nuclear energy: New technologies and innovations could dramatically transform AI infrastructure over the next two…",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "Scaling agentic AI across the healthcare revenue cycle",
-      "link": "https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle",
-      "excerpt": "Most health systems now use AI in the revenue cycle, but few have seen tangible results. Success stems from partnering across functions and building agentic…",
-      "date": "2026-12-11T00:00:00.000Z",
-      "source_id": "mckinsey",
-      "source_name": "McKinsey",
-      "priority": 2,
-      "tags": [
-        "战略",
-        "管理",
-        "AI"
-      ],
-      "category": "ai-management",
-      "tldr": "Most health systems now use AI in the revenue cycle, but few have seen tangible results. Success stems from partnering across functions and building agentic…",
+      "tldr": "AI will expand value while disrupting who holds it. With up to $12 trillion at stake by 2035, businesses should look to the competitive advantages that AI…",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -874,25 +893,6 @@
       ],
       "category": "design-director",
       "tldr": "CEOs expect measurable growth from marketing. CMOs can reinvent marketing using agentic AI as a true engine of growth, but success requires redesigning the…",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "Business value and disruption from AI",
-      "link": "https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai",
-      "excerpt": "AI will expand value while disrupting who holds it. With up to $12 trillion at stake by 2035, businesses should look to the competitive advantages that AI…",
-      "date": "2026-12-10T00:00:00.000Z",
-      "source_id": "mckinsey",
-      "source_name": "McKinsey",
-      "priority": 2,
-      "tags": [
-        "战略",
-        "管理",
-        "AI"
-      ],
-      "category": "ai-management",
-      "tldr": "AI will expand value while disrupting who holds it. With up to $12 trillion at stake by 2035, businesses should look to the competitive advantages that AI…",
       "insight": "",
       "suggestion": "",
       "enriched": false
