@@ -1,14 +1,33 @@
 {
-  "generated": "2026-12-14T16:33:09.006Z",
-  "cutoff": "2026-11-14T16:31:46.941Z",
-  "total": 53,
+  "generated": "2026-12-15T20:58:18.077Z",
+  "cutoff": "2026-11-15T20:57:04.420Z",
+  "total": 54,
   "sources_attempted": 13,
   "items": [
     {
-      "title": "Introducing GPT‑6.3 Astra",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "date": "2026-12-11T19:00:00.000Z",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "excerpt": "",
+      "date": "2026-12-15T18:01:30.000Z",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "研究",
+        "模型"
+      ],
+      "category": "ai-cognition",
+      "tldr": "",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "date": "2026-12-15T18:00:00.000Z",
       "source_id": "openai",
       "source_name": "OpenAI",
       "priority": 0,
@@ -18,7 +37,197 @@
         "产品"
       ],
       "category": "ai-cognition",
-      "tldr": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "tldr": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than…",
+      "date": "2026-12-15T18:00:00.000Z",
+      "source_id": "openai",
+      "source_name": "OpenAI",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "模型",
+        "产品"
+      ],
+      "category": "ai-cognition",
+      "tldr": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than…",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "excerpt": "",
+      "date": "2026-12-15T17:53:30.000Z",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "研究",
+        "模型"
+      ],
+      "category": "ai-cognition",
+      "tldr": "",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "excerpt": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "date": "2026-12-15T08:00:00.000Z",
+      "source_id": "openai",
+      "source_name": "OpenAI",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "模型",
+        "产品"
+      ],
+      "category": "ai-cognition",
+      "tldr": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "link": "https://openai.com/index/enterprise-ai-in-2027",
+      "excerpt": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic…",
+      "date": "2026-12-15T06:00:00.000Z",
+      "source_id": "openai",
+      "source_name": "OpenAI",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "模型",
+        "产品"
+      ],
+      "category": "ai-agent",
+      "tldr": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic…",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday…",
+      "date": "2026-12-14T20:00:00.000Z",
+      "source_id": "openai",
+      "source_name": "OpenAI",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "模型",
+        "产品"
+      ],
+      "category": "ai-cognition",
+      "tldr": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday…",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Meet Skydive",
+      "link": "https://openai.com/index/meet-skydive",
+      "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "date": "2026-12-14T18:00:00.000Z",
+      "source_id": "openai",
+      "source_name": "OpenAI",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "模型",
+        "产品"
+      ],
+      "category": "ai-cognition",
+      "tldr": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Is insurance the answer?",
+      "link": "https://openai.com/index/is-insurance-the-answer",
+      "excerpt": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "date": "2026-12-14T18:00:00.000Z",
+      "source_id": "openai",
+      "source_name": "OpenAI",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "模型",
+        "产品"
+      ],
+      "category": "ai-agent",
+      "tldr": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "link": "https://openai.com/index/preserving-human-understanding",
+      "excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "date": "2026-12-14T12:00:00.000Z",
+      "source_id": "openai",
+      "source_name": "OpenAI",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "模型",
+        "产品"
+      ],
+      "category": "ai-cognition",
+      "tldr": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "excerpt": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "date": "2026-12-14T00:00:00.000Z",
+      "source_id": "openai",
+      "source_name": "OpenAI",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "模型",
+        "产品"
+      ],
+      "category": "ai-agent",
+      "tldr": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "excerpt": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "date": "2026-12-14T00:00:00.000Z",
+      "source_id": "openai",
+      "source_name": "OpenAI",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "模型",
+        "产品"
+      ],
+      "category": "ai-cognition",
+      "tldr": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -43,25 +252,6 @@
       "enriched": false
     },
     {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before…",
-      "date": "2026-12-11T00:00:00.000Z",
-      "source_id": "openai",
-      "source_name": "OpenAI",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "模型",
-        "产品"
-      ],
-      "category": "ai-cognition",
-      "tldr": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before…",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
       "title": "Accurate, robust transcription for real-world audio",
       "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "excerpt": "",
@@ -81,44 +271,6 @@
       "enriched": false
     },
     {
-      "title": "Investing in San Francisco",
-      "link": "https://openai.com/index/investing-in-san-francisco-housing",
-      "excerpt": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "date": "2026-12-10T15:00:00.000Z",
-      "source_id": "openai",
-      "source_name": "OpenAI",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "模型",
-        "产品"
-      ],
-      "category": "ai-cognition",
-      "tldr": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "Honoring human rights defenders",
-      "link": "https://openai.com/index/honoring-human-rights-defenders",
-      "excerpt": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "date": "2026-12-10T14:00:00.000Z",
-      "source_id": "openai",
-      "source_name": "OpenAI",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "模型",
-        "产品"
-      ],
-      "category": "ai-management",
-      "tldr": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
@@ -133,120 +285,6 @@
       ],
       "category": "ai-cognition",
       "tldr": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "Additional privacy information for Australian users",
-      "link": "https://openai.com/policies/au-privacy-information",
-      "excerpt": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "date": "2026-12-10T12:00:00.000Z",
-      "source_id": "openai",
-      "source_name": "OpenAI",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "模型",
-        "产品"
-      ],
-      "category": "ai-management",
-      "tldr": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "Reconstructing molecular structures with AI",
-      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "excerpt": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "date": "2026-12-10T08:00:00.000Z",
-      "source_id": "openai",
-      "source_name": "OpenAI",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "模型",
-        "产品"
-      ],
-      "category": "ai-cognition",
-      "tldr": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "excerpt": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "date": "2026-12-09T18:00:00.000Z",
-      "source_id": "openai",
-      "source_name": "OpenAI",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "模型",
-        "产品"
-      ],
-      "category": "ai-cognition",
-      "tldr": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "date": "2026-12-09T16:00:00.000Z",
-      "source_id": "openai",
-      "source_name": "OpenAI",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "模型",
-        "产品"
-      ],
-      "category": "ai-agent",
-      "tldr": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "How much water and electricity does AI use?",
-      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "date": "2026-12-09T09:00:00.000Z",
-      "source_id": "openai",
-      "source_name": "OpenAI",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "模型",
-        "产品"
-      ],
-      "category": "ai-cognition",
-      "tldr": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "link": "https://openai.com/index/vulnerability-response-with-ai",
-      "excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "date": "2026-12-08T18:00:00.000Z",
-      "source_id": "openai",
-      "source_name": "OpenAI",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "模型",
-        "产品"
-      ],
-      "category": "ai-cognition",
-      "tldr": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -347,58 +385,77 @@
       "enriched": false
     },
     {
-      "title": "Introducing Gemini 4 Neon",
-      "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "excerpt": "",
-      "date": "2026-11-18T21:35:43.000Z",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "研究",
-        "模型"
-      ],
-      "category": "ai-cognition",
-      "tldr": "",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-      "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-      "excerpt": "",
-      "date": "2026-11-18T21:35:43.000Z",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "研究",
-        "模型"
-      ],
-      "category": "ai-cognition",
-      "tldr": "",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "AI for UX: Getting Started with 6 Core Proficiencies",
-      "link": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "excerpt": "Frequent AI use doesn’t guarantee skilled use. Building these 6 proficiencies will help you get real value from AI in your UX work.",
-      "date": "2026-12-11T18:00:00.000Z",
-      "source_id": "nngroup",
-      "source_name": "NNGroup",
+      "title": "9 updates that change how you work with the Figma agent",
+      "link": "https://www.figma.com/blog/9-figma-agent-updates/",
+      "excerpt": "From remembering your preferences across chats to acting on feedback in comments, our latest updates make the Figma agent a better collaborator on the canvas.",
+      "date": "2026-12-15T18:00:00.000Z",
+      "source_id": "figma",
+      "source_name": "Figma",
       "priority": 1,
       "tags": [
-        "UX",
         "设计",
-        "研究"
+        "工具",
+        "产品"
+      ],
+      "category": "ai-agent",
+      "tldr": "From remembering your preferences across chats to acting on feedback in comments, our latest updates make the Figma agent a better collaborator on the canvas.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "How we brought code to the Figma platform",
+      "link": "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/",
+      "excerpt": "Over the past two years, we’ve expanded how you can build with code in Figma: from a static site builder to a full-stack code platform. To support this…",
+      "date": "2026-12-15T16:02:00.000Z",
+      "source_id": "figma",
+      "source_name": "Figma",
+      "priority": 1,
+      "tags": [
+        "设计",
+        "工具",
+        "产品"
       ],
       "category": "ai-ux",
-      "tldr": "Frequent AI use doesn’t guarantee skilled use. Building these 6 proficiencies will help you get real value from AI in your UX work.",
+      "tldr": "Over the past two years, we’ve expanded how you can build with code in Figma: from a static site builder to a full-stack code platform. To support this…",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Explore, design, and build with the Figma plugin in ChatGPT",
+      "link": "https://www.figma.com/blog/figma-plugin-in-chatgpt/",
+      "excerpt": "Bring Figma’s collaborative canvas to ChatGPT, where your team can explore, edit, and build on ideas together.",
+      "date": "2026-12-15T15:05:00.000Z",
+      "source_id": "figma",
+      "source_name": "Figma",
+      "priority": 1,
+      "tags": [
+        "设计",
+        "工具",
+        "产品"
+      ],
+      "category": "ai-ux",
+      "tldr": "Bring Figma’s collaborative canvas to ChatGPT, where your team can explore, edit, and build on ideas together.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Workflow lab: From existing code to editable designs with MCP",
+      "link": "https://www.figma.com/blog/workflow-lab-mcp/",
+      "excerpt": "Figma’s MCP server lets coding agents create and edit designs on the canvas. See how one engineer uses it to bring an existing app into Figma and guide Codex…",
+      "date": "2026-12-14T20:21:00.000Z",
+      "source_id": "figma",
+      "source_name": "Figma",
+      "priority": 1,
+      "tags": [
+        "设计",
+        "工具",
+        "产品"
+      ],
+      "category": "ai-agent",
+      "tldr": "Figma’s MCP server lets coding agents create and edit designs on the canvas. See how one engineer uses it to bring an existing app into Figma and guide Codex…",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -418,6 +475,25 @@
       ],
       "category": "ai-ux",
       "tldr": "The study guides and glossaries that were most popular in 2026",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "AI for UX: Getting Started with 6 Core Proficiencies",
+      "link": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "excerpt": "Frequent AI use doesn’t guarantee skilled use. Building these 6 proficiencies will help you get real value from AI in your UX work.",
+      "date": "2026-12-11T18:00:00.000Z",
+      "source_id": "nngroup",
+      "source_name": "NNGroup",
+      "priority": 1,
+      "tags": [
+        "UX",
+        "设计",
+        "研究"
+      ],
+      "category": "ai-ux",
+      "tldr": "Frequent AI use doesn’t guarantee skilled use. Building these 6 proficiencies will help you get real value from AI in your UX work.",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -651,25 +727,6 @@
       "enriched": false
     },
     {
-      "title": "Workflow lab: Turning context into a plan with Specs and the Figma agent",
-      "link": "https://www.figma.com/blog/workflow-lab-specs-and-the-figma-agent/",
-      "excerpt": "Bringing scattered context onto the canvas helps teams connect the diagrams, designs, and technical decisions they need to build, all in one place. This…",
-      "date": "2026-11-20T22:17:00.000Z",
-      "source_id": "figma",
-      "source_name": "Figma",
-      "priority": 1,
-      "tags": [
-        "设计",
-        "工具",
-        "产品"
-      ],
-      "category": "ai-agent",
-      "tldr": "Bringing scattered context onto the canvas helps teams connect the diagrams, designs, and technical decisions they need to build, all in one place. This…",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
       "title": "Qualitative User-Research Methods: An Overview",
       "link": "https://www.nngroup.com/articles/qual-research-methods/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
       "excerpt": "Want to know why users struggle or what they need? Start by choosing the right method. Here are 4 of the most popular qualitative UX-research methods.",
@@ -708,39 +765,115 @@
       "enriched": false
     },
     {
-      "title": "Source material: Creative Director Chase Rutherford on what makes something iconic",
-      "link": "https://www.figma.com/blog/source-material-chase-rutherford/",
-      "excerpt": "From internet ephemera and fashion to found images, objects, and cultural oddities, Chase explores how the things around us can be pulled apart,…",
-      "date": "2026-11-18T19:43:00.000Z",
-      "source_id": "figma",
-      "source_name": "Figma",
-      "priority": 1,
+      "title": "AI in the Australian for-purpose sector: How to pilot safely",
+      "link": "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely",
+      "excerpt": "Choose a meaningful workflow—not another AI tool—to test value, manage risk, and build confidence across your organisation.",
+      "date": "2026-12-15T00:00:00.000Z",
+      "source_id": "mckinsey",
+      "source_name": "McKinsey",
+      "priority": 2,
       "tags": [
-        "设计",
-        "工具",
-        "产品"
+        "战略",
+        "管理",
+        "AI"
       ],
-      "category": "ai-ux",
-      "tldr": "From internet ephemera and fashion to found images, objects, and cultural oddities, Chase explores how the things around us can be pulled apart,…",
+      "category": "ai-management",
+      "tldr": "Choose a meaningful workflow—not another AI tool—to test value, manage risk, and build confidence across your organisation.",
       "insight": "",
       "suggestion": "",
       "enriched": false
     },
     {
-      "title": "How 1Password uses Figma Make to design for trust and certainty",
-      "link": "https://www.figma.com/blog/1password-figma-make/",
-      "excerpt": "From autofill to AI agent approvals, every 1Password interaction counts. Here's how the design team uses Figma Make to design moments users trust.",
-      "date": "2026-11-16T18:03:00.000Z",
-      "source_id": "figma",
-      "source_name": "Figma",
-      "priority": 1,
+      "title": "McKinsey Global Institute: 2026 in charts",
+      "link": "https://www.mckinsey.com/mgi/our-research/mckinsey-global-institute-2026-in-charts",
+      "excerpt": "Here are some of the McKinsey Global Institute’s favorite data visualizations from 2026.",
+      "date": "2026-12-15T00:00:00.000Z",
+      "source_id": "mckinsey",
+      "source_name": "McKinsey",
+      "priority": 2,
       "tags": [
-        "设计",
-        "工具",
-        "产品"
+        "战略",
+        "管理",
+        "AI"
       ],
-      "category": "ai-agent",
-      "tldr": "From autofill to AI agent approvals, every 1Password interaction counts. Here's how the design team uses Figma Make to design moments users trust.",
+      "category": "ai-management",
+      "tldr": "Here are some of the McKinsey Global Institute’s favorite data visualizations from 2026.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Europe on the move: A conversation with EQT’s Christian Sinding",
+      "link": "https://www.mckinsey.com/featured-insights/insights-on-europe/podcasts-and-videos/europe-on-the-move-a-conversation-with-eqts-christian-sinding",
+      "excerpt": "The Scaleup Europe Fund, a blend of public and private capital, and managed by EQT Group, is providing the funding to keep Europe’s top deep-tech scale-ups at…",
+      "date": "2026-12-15T00:00:00.000Z",
+      "source_id": "mckinsey",
+      "source_name": "McKinsey",
+      "priority": 2,
+      "tags": [
+        "战略",
+        "管理",
+        "AI"
+      ],
+      "category": "ai-management",
+      "tldr": "The Scaleup Europe Fund, a blend of public and private capital, and managed by EQT Group, is providing the funding to keep Europe’s top deep-tech scale-ups at…",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "The trust imperative: Getting AI-era financial metrics right",
+      "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-trust-imperative-getting-ai-era-financial-metrics-right",
+      "excerpt": "Our study revealed flaws in how popular LLMs retrieve figures and calculate metrics. Here’s what investors, analysts, and CFOs need to know.",
+      "date": "2026-12-15T00:00:00.000Z",
+      "source_id": "mckinsey",
+      "source_name": "McKinsey",
+      "priority": 2,
+      "tags": [
+        "战略",
+        "管理",
+        "AI"
+      ],
+      "category": "ai-management",
+      "tldr": "Our study revealed flaws in how popular LLMs retrieve figures and calculate metrics. Here’s what investors, analysts, and CFOs need to know.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Rethinking work for the AI era: A conversation with UKG’s Prakash Kota",
+      "link": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/rethinking-work-for-the-ai-era-a-conversation-with-ukgs-prakash-kota",
+      "excerpt": "UKG’s chief transformation officer explains why companies should redesign work around AI and why the people side of change matters most for progress.",
+      "date": "2026-12-15T00:00:00.000Z",
+      "source_id": "mckinsey",
+      "source_name": "McKinsey",
+      "priority": 2,
+      "tags": [
+        "战略",
+        "管理",
+        "AI"
+      ],
+      "category": "ai-management",
+      "tldr": "UKG’s chief transformation officer explains why companies should redesign work around AI and why the people side of change matters most for progress.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "A new way to forecast and shape the future",
+      "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/a-new-way-to-forecast-and-shape-the-future",
+      "excerpt": "Grounding forecasts in business decisions and using AI to reveal underlying assumptions can improve outcomes.",
+      "date": "2026-12-14T00:00:00.000Z",
+      "source_id": "mckinsey",
+      "source_name": "McKinsey",
+      "priority": 2,
+      "tags": [
+        "战略",
+        "管理",
+        "AI"
+      ],
+      "category": "ai-management",
+      "tldr": "Grounding forecasts in business decisions and using AI to reveal underlying assumptions can improve outcomes.",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -784,25 +917,6 @@
       "enriched": false
     },
     {
-      "title": "A new way to forecast and shape the future",
-      "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/a-new-way-to-forecast-and-shape-the-future",
-      "excerpt": "Grounding forecasts in business decisions and using AI to reveal underlying assumptions can improve outcomes.",
-      "date": "2026-12-14T00:00:00.000Z",
-      "source_id": "mckinsey",
-      "source_name": "McKinsey",
-      "priority": 2,
-      "tags": [
-        "战略",
-        "管理",
-        "AI"
-      ],
-      "category": "ai-management",
-      "tldr": "Grounding forecasts in business decisions and using AI to reveal underlying assumptions can improve outcomes.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
       "title": "Brian G. Donley, MD, on inspiring purpose and embracing innovation",
       "link": "https://www.mckinsey.com/industries/healthcare/our-insights/brian-g-donley-md-on-inspiring-purpose-and-embracing-innovation",
       "excerpt": "Brian G. Donley, MD, president and CEO of NewYork-Presbyterian, discusses how building a culture of continuous learning and unabashed creativity leads to…",
@@ -822,10 +936,10 @@
       "enriched": false
     },
     {
-      "title": "AI’s next power play: Perspectives on the future of AI infrastructure",
-      "link": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/ais-next-power-play-perspectives-on-the-future-of-ai-infrastructure",
-      "excerpt": "Data centers in space, advanced cooling, nuclear energy: New technologies and innovations could dramatically transform AI infrastructure over the next two…",
-      "date": "2026-12-11T00:00:00.000Z",
+      "title": "High five: Scrolling through 2026",
+      "link": "https://www.mckinsey.com/quarterly/the-five-fifty/five-fifty-high-five-scrolling-through-2026",
+      "excerpt": "What captured our readers’ attention this year? From rising AI costs to the power of brain capital to quantum computing’s potential, revisit our five most…",
+      "date": "2026-12-14T00:00:00.000Z",
       "source_id": "mckinsey",
       "source_name": "McKinsey",
       "priority": 2,
@@ -835,102 +949,7 @@
         "AI"
       ],
       "category": "ai-management",
-      "tldr": "Data centers in space, advanced cooling, nuclear energy: New technologies and innovations could dramatically transform AI infrastructure over the next two…",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "How AI Labs at Salesforce is putting AI to work across the enterprise",
-      "link": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/how-ai-labs-at-salesforce-is-putting-ai-to-work-across-the-enterprise",
-      "excerpt": "Kaylin Voss, chief revenue officer of Salesforce’s AI Labs, explains how the business, which operates like a venture firm inside Salesforce, uses AI to help…",
-      "date": "2026-12-11T00:00:00.000Z",
-      "source_id": "mckinsey",
-      "source_name": "McKinsey",
-      "priority": 2,
-      "tags": [
-        "战略",
-        "管理",
-        "AI"
-      ],
-      "category": "ai-management",
-      "tldr": "Kaylin Voss, chief revenue officer of Salesforce’s AI Labs, explains how the business, which operates like a venture firm inside Salesforce, uses AI to help…",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "Scaling agentic AI across the healthcare revenue cycle",
-      "link": "https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle",
-      "excerpt": "Most health systems now use AI in the revenue cycle, but few have seen tangible results. Success stems from partnering across functions and building agentic…",
-      "date": "2026-12-11T00:00:00.000Z",
-      "source_id": "mckinsey",
-      "source_name": "McKinsey",
-      "priority": 2,
-      "tags": [
-        "战略",
-        "管理",
-        "AI"
-      ],
-      "category": "ai-management",
-      "tldr": "Most health systems now use AI in the revenue cycle, but few have seen tangible results. Success stems from partnering across functions and building agentic…",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "The more AI can do, the more purpose matters",
-      "link": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters",
-      "excerpt": "AI expands possibilities, but people determine which ones are worth pursuing. As human work becomes more about judgment, purpose helps employees make choices…",
-      "date": "2026-12-11T00:00:00.000Z",
-      "source_id": "mckinsey",
-      "source_name": "McKinsey",
-      "priority": 2,
-      "tags": [
-        "战略",
-        "管理",
-        "AI"
-      ],
-      "category": "ai-management",
-      "tldr": "AI expands possibilities, but people determine which ones are worth pursuing. As human work becomes more about judgment, purpose helps employees make choices…",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "Supply chain resilience in a semiconductor-powered world",
-      "link": "https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world",
-      "excerpt": "Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply…",
-      "date": "2026-12-11T00:00:00.000Z",
-      "source_id": "mckinsey",
-      "source_name": "McKinsey",
-      "priority": 2,
-      "tags": [
-        "战略",
-        "管理",
-        "AI"
-      ],
-      "category": "ai-management",
-      "tldr": "Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply…",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "Business value and disruption from AI",
-      "link": "https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai",
-      "excerpt": "AI will expand value while disrupting who holds it. With up to $12 trillion at stake by 2035, businesses should look to the competitive advantages that AI…",
-      "date": "2026-12-10T00:00:00.000Z",
-      "source_id": "mckinsey",
-      "source_name": "McKinsey",
-      "priority": 2,
-      "tags": [
-        "战略",
-        "管理",
-        "AI"
-      ],
-      "category": "ai-management",
-      "tldr": "AI will expand value while disrupting who holds it. With up to $12 trillion at stake by 2035, businesses should look to the competitive advantages that AI…",
+      "tldr": "What captured our readers’ attention this year? From rising AI costs to the power of brain capital to quantum computing’s potential, revisit our five most…",
       "insight": "",
       "suggestion": "",
       "enriched": false
