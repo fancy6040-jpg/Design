@@ -1,9 +1,28 @@
 {
-  "generated": "2026-12-15T20:58:18.077Z",
-  "cutoff": "2026-11-15T20:57:04.420Z",
-  "total": 54,
+  "generated": "2026-12-16T12:58:31.061Z",
+  "cutoff": "2026-11-16T12:56:59.796Z",
+  "total": 53,
   "sources_attempted": 13,
   "items": [
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "excerpt": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating…",
+      "date": "2026-12-16T00:00:00.000Z",
+      "source_id": "openai",
+      "source_name": "OpenAI",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "模型",
+        "产品"
+      ],
+      "category": "ai-cognition",
+      "tldr": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating…",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
     {
       "title": "Lyria 4: Evolving music generation into co-production",
       "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
@@ -19,25 +38,6 @@
       ],
       "category": "ai-cognition",
       "tldr": "",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "The judgement bubble",
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "date": "2026-12-15T18:00:00.000Z",
-      "source_id": "openai",
-      "source_name": "OpenAI",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "模型",
-        "产品"
-      ],
-      "category": "ai-cognition",
-      "tldr": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -62,10 +62,48 @@
       "enriched": false
     },
     {
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "date": "2026-12-15T18:00:00.000Z",
+      "source_id": "openai",
+      "source_name": "OpenAI",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "模型",
+        "产品"
+      ],
+      "category": "ai-cognition",
+      "tldr": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
       "excerpt": "",
       "date": "2026-12-15T17:53:30.000Z",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "研究",
+        "模型"
+      ],
+      "category": "ai-cognition",
+      "tldr": "",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "excerpt": "",
+      "date": "2026-12-15T09:55:26.000Z",
       "source_id": "deepmind",
       "source_name": "Google DeepMind",
       "priority": 0,
@@ -195,9 +233,9 @@
       "enriched": false
     },
     {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "excerpt": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "title": "How teams across MIXI build software with Codex",
+      "link": "https://openai.com/business/customer-stories/mixi-codex",
+      "excerpt": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "date": "2026-12-14T00:00:00.000Z",
       "source_id": "openai",
       "source_name": "OpenAI",
@@ -207,27 +245,8 @@
         "模型",
         "产品"
       ],
-      "category": "ai-agent",
-      "tldr": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "excerpt": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "date": "2026-12-14T00:00:00.000Z",
-      "source_id": "openai",
-      "source_name": "OpenAI",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "模型",
-        "产品"
-      ],
-      "category": "ai-cognition",
-      "tldr": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "category": "ai-management",
+      "tldr": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -361,25 +380,6 @@
       ],
       "category": "ai-cognition",
       "tldr": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "excerpt": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "date": "2026-11-23T16:59:40.000Z",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "研究",
-        "模型"
-      ],
-      "category": "ai-agent",
-      "tldr": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -765,6 +765,25 @@
       "enriched": false
     },
     {
+      "title": "Agents need master data management, and it needs them",
+      "link": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
+      "excerpt": "AI agents are both dependents and orchestrators of master data. They need organized data to operate but can also do the work of keeping it organized,…",
+      "date": "2026-12-16T00:00:00.000Z",
+      "source_id": "mckinsey",
+      "source_name": "McKinsey",
+      "priority": 2,
+      "tags": [
+        "战略",
+        "管理",
+        "AI"
+      ],
+      "category": "ai-management",
+      "tldr": "AI agents are both dependents and orchestrators of master data. They need organized data to operate but can also do the work of keeping it organized,…",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
       "title": "AI in the Australian for-purpose sector: How to pilot safely",
       "link": "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely",
       "excerpt": "Choose a meaningful workflow—not another AI tool—to test value, manage risk, and build confidence across your organisation.",
@@ -784,25 +803,6 @@
       "enriched": false
     },
     {
-      "title": "McKinsey Global Institute: 2026 in charts",
-      "link": "https://www.mckinsey.com/mgi/our-research/mckinsey-global-institute-2026-in-charts",
-      "excerpt": "Here are some of the McKinsey Global Institute’s favorite data visualizations from 2026.",
-      "date": "2026-12-15T00:00:00.000Z",
-      "source_id": "mckinsey",
-      "source_name": "McKinsey",
-      "priority": 2,
-      "tags": [
-        "战略",
-        "管理",
-        "AI"
-      ],
-      "category": "ai-management",
-      "tldr": "Here are some of the McKinsey Global Institute’s favorite data visualizations from 2026.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
       "title": "Europe on the move: A conversation with EQT’s Christian Sinding",
       "link": "https://www.mckinsey.com/featured-insights/insights-on-europe/podcasts-and-videos/europe-on-the-move-a-conversation-with-eqts-christian-sinding",
       "excerpt": "The Scaleup Europe Fund, a blend of public and private capital, and managed by EQT Group, is providing the funding to keep Europe’s top deep-tech scale-ups at…",
@@ -817,6 +817,25 @@
       ],
       "category": "ai-management",
       "tldr": "The Scaleup Europe Fund, a blend of public and private capital, and managed by EQT Group, is providing the funding to keep Europe’s top deep-tech scale-ups at…",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "McKinsey Global Institute: 2026 in charts",
+      "link": "https://www.mckinsey.com/mgi/our-research/mckinsey-global-institute-2026-in-charts",
+      "excerpt": "Here are some of the McKinsey Global Institute’s favorite data visualizations from 2026.",
+      "date": "2026-12-15T00:00:00.000Z",
+      "source_id": "mckinsey",
+      "source_name": "McKinsey",
+      "priority": 2,
+      "tags": [
+        "战略",
+        "管理",
+        "AI"
+      ],
+      "category": "ai-management",
+      "tldr": "Here are some of the McKinsey Global Institute’s favorite data visualizations from 2026.",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -860,25 +879,6 @@
       "enriched": false
     },
     {
-      "title": "A new way to forecast and shape the future",
-      "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/a-new-way-to-forecast-and-shape-the-future",
-      "excerpt": "Grounding forecasts in business decisions and using AI to reveal underlying assumptions can improve outcomes.",
-      "date": "2026-12-14T00:00:00.000Z",
-      "source_id": "mckinsey",
-      "source_name": "McKinsey",
-      "priority": 2,
-      "tags": [
-        "战略",
-        "管理",
-        "AI"
-      ],
-      "category": "ai-management",
-      "tldr": "Grounding forecasts in business decisions and using AI to reveal underlying assumptions can improve outcomes.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
       "title": "State of Customer Care 2027: Leaders pull ahead in race to agentic value",
       "link": "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
       "excerpt": "McKinsey’s sixth State of Customer Care survey finds frontrunner companies are turning customer care AI into stronger economics, new ways of working, and…",
@@ -917,9 +917,9 @@
       "enriched": false
     },
     {
-      "title": "Brian G. Donley, MD, on inspiring purpose and embracing innovation",
-      "link": "https://www.mckinsey.com/industries/healthcare/our-insights/brian-g-donley-md-on-inspiring-purpose-and-embracing-innovation",
-      "excerpt": "Brian G. Donley, MD, president and CEO of NewYork-Presbyterian, discusses how building a culture of continuous learning and unabashed creativity leads to…",
+      "title": "A new way to forecast and shape the future",
+      "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/a-new-way-to-forecast-and-shape-the-future",
+      "excerpt": "Grounding forecasts in business decisions and using AI to reveal underlying assumptions can improve outcomes.",
       "date": "2026-12-14T00:00:00.000Z",
       "source_id": "mckinsey",
       "source_name": "McKinsey",
@@ -929,8 +929,8 @@
         "管理",
         "AI"
       ],
-      "category": "design-director",
-      "tldr": "Brian G. Donley, MD, president and CEO of NewYork-Presbyterian, discusses how building a culture of continuous learning and unabashed creativity leads to…",
+      "category": "ai-management",
+      "tldr": "Grounding forecasts in business decisions and using AI to reveal underlying assumptions can improve outcomes.",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -1007,25 +1007,6 @@
       ],
       "category": "ai-management",
       "tldr": "Gillian Blease/Ikon Images When fast-casual restaurant chain Sweetgreen had its 2021 initial public offering, it highlighted its customizable salads (like the…",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "The Silent Eldercare Crisis: How Leaders Can Help",
-      "link": "https://sloanreview.mit.edu/article/the-silent-eldercare-crisis-how-leaders-can-help/",
-      "excerpt": "Andrew Baker/Ikon Images As of 2024, over 38 million Americans were providing unpaid care to an older adult. Almost two-thirds of them, 62%, were doing so…",
-      "date": "2026-11-16T12:46:23.000Z",
-      "source_id": "mit-sloan",
-      "source_name": "MIT Sloan",
-      "priority": 2,
-      "tags": [
-        "管理",
-        "AI",
-        "战略"
-      ],
-      "category": "ai-management",
-      "tldr": "Andrew Baker/Ikon Images As of 2024, over 38 million Americans were providing unpaid care to an older adult. Almost two-thirds of them, 62%, were doing so…",
       "insight": "",
       "suggestion": "",
       "enriched": false
