@@ -1,9 +1,28 @@
 {
-  "generated": "2026-12-16T12:58:31.061Z",
-  "cutoff": "2026-11-16T12:56:59.796Z",
+  "generated": "2026-12-17T07:54:22.462Z",
+  "cutoff": "2026-11-17T07:52:51.550Z",
   "total": 53,
   "sources_attempted": 13,
   "items": [
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "excerpt": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "date": "2026-12-16T16:00:00.000Z",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "研究",
+        "模型"
+      ],
+      "category": "ai-cognition",
+      "tldr": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
     {
       "title": "How Deutsche Telekom turns conversation into connection",
       "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -24,20 +43,20 @@
       "enriched": false
     },
     {
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "excerpt": "",
-      "date": "2026-12-15T18:01:30.000Z",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "excerpt": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "date": "2026-12-16T00:00:00.000Z",
+      "source_id": "openai",
+      "source_name": "OpenAI",
       "priority": 0,
       "tags": [
         "AI",
-        "研究",
-        "模型"
+        "模型",
+        "产品"
       ],
-      "category": "ai-cognition",
-      "tldr": "",
+      "category": "ai-ux",
+      "tldr": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -81,10 +100,10 @@
       "enriched": false
     },
     {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "excerpt": "",
-      "date": "2026-12-15T17:53:30.000Z",
+      "title": "A more helpful creative agent in Google Flow",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "excerpt": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "date": "2026-12-15T18:00:00.000Z",
       "source_id": "deepmind",
       "source_name": "Google DeepMind",
       "priority": 0,
@@ -93,17 +112,17 @@
         "研究",
         "模型"
       ],
-      "category": "ai-cognition",
-      "tldr": "",
+      "category": "ai-agent",
+      "tldr": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
       "insight": "",
       "suggestion": "",
       "enriched": false
     },
     {
-      "title": "Gemini Decision 2: A frontier decision model",
-      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "excerpt": "",
-      "date": "2026-12-15T09:55:26.000Z",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "excerpt": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "date": "2026-12-15T17:30:00.000Z",
       "source_id": "deepmind",
       "source_name": "Google DeepMind",
       "priority": 0,
@@ -113,7 +132,45 @@
         "模型"
       ],
       "category": "ai-cognition",
-      "tldr": "",
+      "tldr": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "How scientists really use AI, according to new data",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "excerpt": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "date": "2026-12-15T15:00:00.000Z",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "研究",
+        "模型"
+      ],
+      "category": "ai-cognition",
+      "tldr": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "3 things we learned from 60 million AI interactions",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "excerpt": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "date": "2026-12-15T14:00:00.000Z",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "研究",
+        "模型"
+      ],
+      "category": "ai-cognition",
+      "tldr": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -233,29 +290,10 @@
       "enriched": false
     },
     {
-      "title": "How teams across MIXI build software with Codex",
-      "link": "https://openai.com/business/customer-stories/mixi-codex",
-      "excerpt": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "date": "2026-12-14T00:00:00.000Z",
-      "source_id": "openai",
-      "source_name": "OpenAI",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "模型",
-        "产品"
-      ],
-      "category": "ai-management",
-      "tldr": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "Easing power grid congestion",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "date": "2026-12-11T14:59:34.000Z",
+      "title": "New updates to SynthID Detector",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "excerpt": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "date": "2026-12-10T17:00:00.000Z",
       "source_id": "deepmind",
       "source_name": "Google DeepMind",
       "priority": 0,
@@ -265,16 +303,16 @@
         "模型"
       ],
       "category": "ai-cognition",
-      "tldr": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "tldr": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
       "insight": "",
       "suggestion": "",
       "enriched": false
     },
     {
-      "title": "Accurate, robust transcription for real-world audio",
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "excerpt": "",
-      "date": "2026-12-10T17:06:40.000Z",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "excerpt": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "date": "2026-12-10T17:00:00.000Z",
       "source_id": "deepmind",
       "source_name": "Google DeepMind",
       "priority": 0,
@@ -284,16 +322,16 @@
         "模型"
       ],
       "category": "ai-cognition",
-      "tldr": "",
+      "tldr": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
       "insight": "",
       "suggestion": "",
       "enriched": false
     },
     {
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "date": "2026-12-10T13:59:25.000Z",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "excerpt": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "date": "2026-12-10T17:00:00.000Z",
       "source_id": "deepmind",
       "source_name": "Google DeepMind",
       "priority": 0,
@@ -303,16 +341,16 @@
         "模型"
       ],
       "category": "ai-cognition",
-      "tldr": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "tldr": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
       "insight": "",
       "suggestion": "",
       "enriched": false
     },
     {
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "excerpt": "",
-      "date": "2026-12-08T14:20:38.000Z",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "excerpt": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+      "date": "2026-12-10T16:00:00.000Z",
       "source_id": "deepmind",
       "source_name": "Google DeepMind",
       "priority": 0,
@@ -322,16 +360,16 @@
         "模型"
       ],
       "category": "ai-cognition",
-      "tldr": "",
+      "tldr": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
       "insight": "",
       "suggestion": "",
       "enriched": false
     },
     {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "excerpt": "",
-      "date": "2026-12-01T17:01:46.000Z",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "excerpt": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "date": "2026-12-09T22:30:00.000Z",
       "source_id": "deepmind",
       "source_name": "Google DeepMind",
       "priority": 0,
@@ -340,46 +378,8 @@
         "研究",
         "模型"
       ],
-      "category": "ai-cognition",
-      "tldr": "",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "date": "2026-12-01T16:58:29.000Z",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "研究",
-        "模型"
-      ],
-      "category": "ai-cognition",
-      "tldr": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "excerpt": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "date": "2026-11-24T13:07:53.000Z",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "研究",
-        "模型"
-      ],
-      "category": "ai-cognition",
-      "tldr": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "category": "ai-agent",
+      "tldr": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -784,6 +784,44 @@
       "enriched": false
     },
     {
+      "title": "The future of US consumer credit cards: Competing beyond the rewards race",
+      "link": "https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race",
+      "excerpt": "As the rewards-based model reaches saturation, issuers need to evolve the ways in which they compete. Three new models could change the game.",
+      "date": "2026-12-16T00:00:00.000Z",
+      "source_id": "mckinsey",
+      "source_name": "McKinsey",
+      "priority": 2,
+      "tags": [
+        "战略",
+        "管理",
+        "AI"
+      ],
+      "category": "ai-management",
+      "tldr": "As the rewards-based model reaches saturation, issuers need to evolve the ways in which they compete. Three new models could change the game.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Competing in an escalation era: Six strategies for tech, media, and telecom",
+      "link": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
+      "excerpt": "Tech, media, and telecom companies have helped build today’s AI-driven economy. Yet to compete in this dynamic era, many may have to choose a new strategy…",
+      "date": "2026-12-16T00:00:00.000Z",
+      "source_id": "mckinsey",
+      "source_name": "McKinsey",
+      "priority": 2,
+      "tags": [
+        "战略",
+        "管理",
+        "AI"
+      ],
+      "category": "ai-management",
+      "tldr": "Tech, media, and telecom companies have helped build today’s AI-driven economy. Yet to compete in this dynamic era, many may have to choose a new strategy…",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
       "title": "AI in the Australian for-purpose sector: How to pilot safely",
       "link": "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely",
       "excerpt": "Choose a meaningful workflow—not another AI tool—to test value, manage risk, and build confidence across your organisation.",
@@ -803,25 +841,6 @@
       "enriched": false
     },
     {
-      "title": "Europe on the move: A conversation with EQT’s Christian Sinding",
-      "link": "https://www.mckinsey.com/featured-insights/insights-on-europe/podcasts-and-videos/europe-on-the-move-a-conversation-with-eqts-christian-sinding",
-      "excerpt": "The Scaleup Europe Fund, a blend of public and private capital, and managed by EQT Group, is providing the funding to keep Europe’s top deep-tech scale-ups at…",
-      "date": "2026-12-15T00:00:00.000Z",
-      "source_id": "mckinsey",
-      "source_name": "McKinsey",
-      "priority": 2,
-      "tags": [
-        "战略",
-        "管理",
-        "AI"
-      ],
-      "category": "ai-management",
-      "tldr": "The Scaleup Europe Fund, a blend of public and private capital, and managed by EQT Group, is providing the funding to keep Europe’s top deep-tech scale-ups at…",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
       "title": "McKinsey Global Institute: 2026 in charts",
       "link": "https://www.mckinsey.com/mgi/our-research/mckinsey-global-institute-2026-in-charts",
       "excerpt": "Here are some of the McKinsey Global Institute’s favorite data visualizations from 2026.",
@@ -836,6 +855,25 @@
       ],
       "category": "ai-management",
       "tldr": "Here are some of the McKinsey Global Institute’s favorite data visualizations from 2026.",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "Europe on the move: A conversation with EQT’s Christian Sinding",
+      "link": "https://www.mckinsey.com/featured-insights/insights-on-europe/podcasts-and-videos/europe-on-the-move-a-conversation-with-eqts-christian-sinding",
+      "excerpt": "The Scaleup Europe Fund, a blend of public and private capital, and managed by EQT Group, is providing the funding to keep Europe’s top deep-tech scale-ups at…",
+      "date": "2026-12-15T00:00:00.000Z",
+      "source_id": "mckinsey",
+      "source_name": "McKinsey",
+      "priority": 2,
+      "tags": [
+        "战略",
+        "管理",
+        "AI"
+      ],
+      "category": "ai-management",
+      "tldr": "The Scaleup Europe Fund, a blend of public and private capital, and managed by EQT Group, is providing the funding to keep Europe’s top deep-tech scale-ups at…",
       "insight": "",
       "suggestion": "",
       "enriched": false
@@ -879,44 +917,6 @@
       "enriched": false
     },
     {
-      "title": "State of Customer Care 2027: Leaders pull ahead in race to agentic value",
-      "link": "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
-      "excerpt": "McKinsey’s sixth State of Customer Care survey finds frontrunner companies are turning customer care AI into stronger economics, new ways of working, and…",
-      "date": "2026-12-14T00:00:00.000Z",
-      "source_id": "mckinsey",
-      "source_name": "McKinsey",
-      "priority": 2,
-      "tags": [
-        "战略",
-        "管理",
-        "AI"
-      ],
-      "category": "ai-management",
-      "tldr": "McKinsey’s sixth State of Customer Care survey finds frontrunner companies are turning customer care AI into stronger economics, new ways of working, and…",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "How Visma is building a software business for the AI era",
-      "link": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era",
-      "excerpt": "What does it take to scale a software business in the AI age? Visma’s CEO Merete Hverven shares lessons on acquisitions, innovation, and building an…",
-      "date": "2026-12-14T00:00:00.000Z",
-      "source_id": "mckinsey",
-      "source_name": "McKinsey",
-      "priority": 2,
-      "tags": [
-        "战略",
-        "管理",
-        "AI"
-      ],
-      "category": "design-director",
-      "tldr": "What does it take to scale a software business in the AI age? Visma’s CEO Merete Hverven shares lessons on acquisitions, innovation, and building an…",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
       "title": "A new way to forecast and shape the future",
       "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/a-new-way-to-forecast-and-shape-the-future",
       "excerpt": "Grounding forecasts in business decisions and using AI to reveal underlying assumptions can improve outcomes.",
@@ -936,9 +936,9 @@
       "enriched": false
     },
     {
-      "title": "High five: Scrolling through 2026",
-      "link": "https://www.mckinsey.com/quarterly/the-five-fifty/five-fifty-high-five-scrolling-through-2026",
-      "excerpt": "What captured our readers’ attention this year? From rising AI costs to the power of brain capital to quantum computing’s potential, revisit our five most…",
+      "title": "How Visma is building a software business for the AI era",
+      "link": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era",
+      "excerpt": "What does it take to scale a software business in the AI age? Visma’s CEO Merete Hverven shares lessons on acquisitions, innovation, and building an…",
       "date": "2026-12-14T00:00:00.000Z",
       "source_id": "mckinsey",
       "source_name": "McKinsey",
@@ -948,8 +948,8 @@
         "管理",
         "AI"
       ],
-      "category": "ai-management",
-      "tldr": "What captured our readers’ attention this year? From rising AI costs to the power of brain capital to quantum computing’s potential, revisit our five most…",
+      "category": "design-director",
+      "tldr": "What does it take to scale a software business in the AI age? Visma’s CEO Merete Hverven shares lessons on acquisitions, innovation, and building an…",
       "insight": "",
       "suggestion": "",
       "enriched": false

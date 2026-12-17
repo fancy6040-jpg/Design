@@ -9616,5 +9616,96 @@
     "insight": "",
     "suggestion": "",
     "enriched": false
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/": {
+    "category": "ai-cognition",
+    "tldr": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
+    "category": "ai-ux",
+    "tldr": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/": {
+    "category": "ai-agent",
+    "tldr": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/": {
+    "category": "ai-cognition",
+    "tldr": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/": {
+    "category": "ai-cognition",
+    "tldr": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/": {
+    "category": "ai-cognition",
+    "tldr": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/": {
+    "category": "ai-cognition",
+    "tldr": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/": {
+    "category": "ai-cognition",
+    "tldr": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/": {
+    "category": "ai-cognition",
+    "tldr": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/": {
+    "category": "ai-cognition",
+    "tldr": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/": {
+    "category": "ai-agent",
+    "tldr": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race": {
+    "category": "ai-management",
+    "tldr": "As the rewards-based model reaches saturation, issuers need to evolve the ways in which they compete. Three new models could change the game.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom": {
+    "category": "ai-management",
+    "tldr": "Tech, media, and telecom companies have helped build today’s AI-driven economy. Yet to compete in this dynamic era, many may have to choose a new strategy…",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
   }
 }
