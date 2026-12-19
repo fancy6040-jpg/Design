@@ -9798,5 +9798,89 @@
     "insight": "",
     "suggestion": "",
     "enriched": false
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": {
+    "category": "ai-agent",
+    "tldr": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://openai.com/index/human-oversight-of-ai-research": {
+    "category": "ai-agent",
+    "tldr": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://openai.com/index/how-we-built-intelligent-ui": {
+    "category": "ai-cognition",
+    "tldr": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://openai.com/index/introducing-gpt-live-1-2": {
+    "category": "ai-cognition",
+    "tldr": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://openai.com/business/customer-stories/abundance-wealth-counselors": {
+    "category": "ai-workflow",
+    "tldr": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://openai.com/business/customer-stories/qodo": {
+    "category": "ai-cognition",
+    "tldr": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://openai.com/index/market-beyond-your-means": {
+    "category": "ai-cognition",
+    "tldr": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://openai.com/index/faster-inference-with-etched": {
+    "category": "ai-cognition",
+    "tldr": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication": {
+    "category": "ai-ux",
+    "tldr": "These 10 user-experience articles published in 2026 were the most popular at launch.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://www.figma.com/blog/jeetu-patels-10-rules/": {
+    "category": "ai-ux",
+    "tldr": "Cisco’s President and Chief Product Officer shares his approach to sweating the details, giving designers a seat at the table, and building products people…",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook": {
+    "category": "ai-management",
+    "tldr": "Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks and its…",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank": {
+    "category": "ai-management",
+    "tldr": "The World Bank’s goals have profound real-world impact, from wider access to electricity to better healthcare. Achieving them means transforming how people…",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
   }
 }
