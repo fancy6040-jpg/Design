@@ -9938,5 +9938,33 @@
     "insight": "",
     "suggestion": "",
     "enriched": false
+  },
+  "https://openai.com/index/chatgpt-financial-services-updates": {
+    "category": "ai-workflow",
+    "tldr": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and…",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://openai.com/index/openai-safety-cases-update": {
+    "category": "ai-management",
+    "tldr": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://openai.com/index/opening-an-openai-office-in-canada": {
+    "category": "ai-management",
+    "tldr": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/": {
+    "category": "ai-cognition",
+    "tldr": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
   }
 }
