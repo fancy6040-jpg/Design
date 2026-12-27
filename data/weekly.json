@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T07:57:00.047Z",
-  "cutoff": "2026-11-26T07:55:52.660Z",
+  "generated": "2026-12-27T07:57:33.765Z",
+  "cutoff": "2026-11-27T07:56:06.823Z",
   "total": 50,
   "sources_attempted": 13,
   "items": [
@@ -803,25 +803,6 @@
       "enriched": false
     },
     {
-      "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
-      "link": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
-      "excerpt": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains.…",
-      "date": "2026-12-18T00:00:00.000Z",
-      "source_id": "mckinsey",
-      "source_name": "McKinsey",
-      "priority": 2,
-      "tags": [
-        "战略",
-        "管理",
-        "AI"
-      ],
-      "category": "ai-management",
-      "tldr": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains.…",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
       "title": "Economic conditions outlook, 2026",
       "link": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
       "excerpt": "Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks and its…",
@@ -836,6 +817,25 @@
       ],
       "category": "ai-management",
       "tldr": "Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks and its…",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
+    {
+      "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
+      "link": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
+      "excerpt": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains.…",
+      "date": "2026-12-18T00:00:00.000Z",
+      "source_id": "mckinsey",
+      "source_name": "McKinsey",
+      "priority": 2,
+      "tags": [
+        "战略",
+        "管理",
+        "AI"
+      ],
+      "category": "ai-management",
+      "tldr": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains.…",
       "insight": "",
       "suggestion": "",
       "enriched": false
