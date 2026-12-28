@@ -1,9 +1,28 @@
 {
-  "generated": "2026-12-27T07:57:33.765Z",
-  "cutoff": "2026-11-27T07:56:06.823Z",
-  "total": 50,
+  "generated": "2026-12-28T08:59:09.789Z",
+  "cutoff": "2026-11-28T08:58:06.768Z",
+  "total": 49,
   "sources_attempted": 13,
   "items": [
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "excerpt": "",
+      "date": "2026-12-27T14:50:31.000Z",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
+      "priority": 0,
+      "tags": [
+        "AI",
+        "研究",
+        "模型"
+      ],
+      "category": "ai-cognition",
+      "tldr": "",
+      "insight": "",
+      "suggestion": "",
+      "enriched": false
+    },
     {
       "title": "Animating worlds",
       "link": "https://openai.com/index/animating-worlds",
@@ -366,25 +385,6 @@
       "enriched": false
     },
     {
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "excerpt": "",
-      "date": "2026-12-08T14:20:38.000Z",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
-      "priority": 0,
-      "tags": [
-        "AI",
-        "研究",
-        "模型"
-      ],
-      "category": "ai-cognition",
-      "tldr": "",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
       "title": "Top 10 UX Videos of 2026",
       "link": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
       "excerpt": "The videos published in 2026 that were most popular at launch",
@@ -741,25 +741,6 @@
       ],
       "category": "ai-ux",
       "tldr": "We are looking for a senior experience designer to lead UX design for nngroup.com, mentor our designers and teach an NN/G Live Online course. Fully remote,…",
-      "insight": "",
-      "suggestion": "",
-      "enriched": false
-    },
-    {
-      "title": "Usability Testing 101",
-      "link": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "excerpt": "Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this.",
-      "date": "2026-11-27T17:00:00.000Z",
-      "source_id": "nngroup",
-      "source_name": "NNGroup",
-      "priority": 1,
-      "tags": [
-        "UX",
-        "设计",
-        "研究"
-      ],
-      "category": "ai-ux",
-      "tldr": "Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this.",
       "insight": "",
       "suggestion": "",
       "enriched": false
