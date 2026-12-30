@@ -10022,5 +10022,19 @@
     "insight": "",
     "suggestion": "",
     "enriched": false
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/": {
+    "category": "ai-cognition",
+    "tldr": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/": {
+    "category": "ai-cognition",
+    "tldr": "Here are Google’s latest AI updates from December 2026",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
   }
 }
