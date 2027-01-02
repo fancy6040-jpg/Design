@@ -10036,5 +10036,12 @@
     "insight": "",
     "suggestion": "",
     "enriched": false
+  },
+  "https://www.nngroup.com/articles/ux-quiz/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication": {
+    "category": "ai-ux",
+    "tldr": "Test your usability knowledge by taking our quiz. All questions and answers are based on articles that we published last year.",
+    "insight": "",
+    "suggestion": "",
+    "enriched": false
   }
 }
